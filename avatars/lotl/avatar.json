@@ -1,0 +1,9 @@
+{
+  "name": "Lotl",
+  "categories": ["animals", "pets"],
+  "tags": ["axolotl", "pink", "cute", "gentle"],
+  "description": "A soft pink axolotl. Its feathery gills lift when it is happy and droop when a build breaks.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

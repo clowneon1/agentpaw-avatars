@@ -1,0 +1,9 @@
+{
+  "name": "Yuzu",
+  "categories": ["animals"],
+  "tags": ["capybara", "hot-tub", "orange", "calm", "sleepy"],
+  "description": "A capybara who works from a hot tub. Errors cost it one drop of sweat, and never the orange on its head.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

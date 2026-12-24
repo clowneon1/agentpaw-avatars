@@ -1,8 +1,22 @@
 # Avatar ideas
 
-## First batch
+## Already here
 
-Maple, Slime and Clad are all cute, so only two of these ten are.
+| Avatar | Personality | Error | Finished |
+| --- | --- | --- | --- |
+| Mochi, a chubby cat | calm | Ears down, tail low | Tail up |
+| Quackers, a rubber duck | deadpan | Raises an eyebrow, crosses out its notes | Throws the notes in the air |
+| Yuzu, a capybara in a tub | calm, sleepy | One drop of sweat | The orange jumps, bubbles fly |
+| Lotl, an axolotl | cute | Gills droop, hands on its cheeks | Gills lift |
+| Wisp, a ghost | moody | Hands up to its headphones: too loud | Music notes, almost a smile |
+| Ember, a dragon | fierce | Breathes fire | Wings wide |
+| Glitch, an old computer | chaotic | Blue screen, sparks | Pixel confetti |
+| Tapi, a cup of milk tea | cute | Leans over, its pearl falls out | Pearls bounce |
+| Spike, a cactus | moody | Its sign says NO! | The flower opens, the sign says ok |
+| Zero, a hacker | cool | Red visor, 404 | Peace sign |
+| Hana, an oni | fierce | White eyes, gritted teeth | Club in the air |
+
+## Next
 
 | Character | Personality | Categories | Working | Error | Finished |
 | --- | --- | --- | --- | --- | --- |
@@ -10,12 +24,8 @@ Maple, Slime and Clad are all cute, so only two of these ten are.
 | Shadow ninja | cool | anime, humans | Fingers blur over the keys | Vanishes in smoke, peeks back | Folds his arms, one nod |
 | Black cat | moody | animals, pets | Types while glaring at you | "Told you so" stare | Slow blink, looks away |
 | Goth girl | moody | anime, humans | Headphones on, bored | Sighs, head on the desk | Tiny smirk, gone at once |
-| Oni | fierce | anime, fantasy | Hammers the keyboard | Steam, stomps, flames | Roars, club in the air |
-| Dragon | fierce | fantasy | Claws on the keys, smoke from the nose | Breathes fire at the laptop | Wings wide, fire in the air |
 | Grumpy goose | chaotic | animals | Pecks at the keys | Honks and flaps | Struts off with the mouse |
-| Glitch robot | chaotic | robots | Code runs down its screen face | Blue screen, sparks | Pixel fireworks |
 | Fox | cute | animals | Tail sways as it types | Hides behind its tail | Jumps and spins |
-| Boba cup | cute | food | Pearls bob with each key | Spills a little | Pearls bounce |
 
 ## Personality
 
@@ -31,18 +41,16 @@ An avatar can be in several categories; each idea is listed once, under its main
 
 | Category | Ideas |
 | --- | --- |
-| Animals | Wolf (fierce), raven (spooky), penguin, owl, frog, capybara, axolotl, hedgehog, otter, sloth |
+| Animals | Wolf (fierce), raven (spooky), penguin, owl, frog, hedgehog, otter, sloth |
 | Pets | Sleepy cat, puppy, hamster, bunny, parrot, goldfish in a bowl (all also Animals) |
-| Humans | Hoodie hacker (cool), detective noir (moody), astronaut, chef, mad scientist (chaotic), gardener, librarian, barista |
+| Humans | Detective noir (moody), astronaut, chef, mad scientist (chaotic), gardener, librarian, barista |
 | Anime | Mecha pilot (cool), vampire (elegant), rival with a scarf (moody), catgirl coder, magical girl, shrine fox spirit, sleepy student (all original) |
-| Fantasy | Reaper (spooky), dark knight (fierce), ghost, wizard, unicorn, phoenix chick, yeti, forest spirit |
+| Fantasy | Reaper (spooky), dark knight (fierce), wizard, unicorn, phoenix chick, yeti, forest spirit |
 | Robots | Battle mech (fierce), retro box robot, floating drone, wind-up toy, robot dog (also Pets) |
 | Food | Angry chilli (fierce), toast, sushi roll, avocado, dumpling, coffee mug |
-| Nature | Grumpy cactus (moody), storm cloud (moody), mushroom, little sun, bonsai, pebble |
-| Objects | Rubber duck, floppy disk, desk lamp, old CRT monitor, paper plane |
+| Nature | Storm cloud (moody), mushroom, little sun, bonsai, pebble |
+| Objects | Floppy disk, desk lamp, paper plane |
 | Seasonal | Snowman, pumpkin, gingerbread person, spring chick, paper lantern |
-
-The rubber duck is a good early extra: programmers already talk to one while debugging.
 
 Anime means the style: big eyes, small body, bold hair. Never a character from a real show, game or manga.
 
