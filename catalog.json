@@ -45,6 +45,119 @@
   ],
   "avatars": [
     {
+      "id": "ember",
+      "name": "Ember",
+      "categories": [
+        "fantasy"
+      ],
+      "tags": [
+        "dragon",
+        "fire",
+        "red",
+        "fierce"
+      ],
+      "description": "A small dragon with a broken horn and a big temper. It breathes fire at bugs, never at you.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/ember/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/ember/sheet.png",
+        "bytes": 8625720,
+        "sha256": "6654fdb45d26d44e043c580e89c43b52cdcf0f00a205118a7449f70cca71cce9",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "glitch",
+      "name": "Glitch",
+      "categories": [
+        "robots",
+        "objects"
+      ],
+      "tags": [
+        "computer",
+        "crt",
+        "retro",
+        "pixel",
+        "chaotic"
+      ],
+      "description": "An old computer that woke up. Its whole mood is on the screen, blue ones included.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/glitch/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/glitch/sheet.png",
+        "bytes": 8142379,
+        "sha256": "999be4ad27b23651b8e7be4e7aa103d849db81dae282c8b26b4db5caa1532753",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "hana",
+      "name": "Hana",
+      "categories": [
+        "anime",
+        "fantasy"
+      ],
+      "tags": [
+        "oni",
+        "horns",
+        "twin-tails",
+        "club",
+        "fierce"
+      ],
+      "description": "A proud little oni with an iron club, kept for bugs only.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/hana/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/hana/sheet.png",
+        "bytes": 9341188,
+        "sha256": "79c0f2739b5c383e530b85c7038f268c422e1df2e7e5606c22162b4deadcf5ef",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "lotl",
+      "name": "Lotl",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "tags": [
+        "axolotl",
+        "pink",
+        "cute",
+        "gentle"
+      ],
+      "description": "A soft pink axolotl. Its feathery gills lift when it is happy and droop when a build breaks.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/lotl/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/lotl/sheet.png",
+        "bytes": 7256180,
+        "sha256": "5d9644e041eb7aaaf8608ee40dbfa75c34cb98bf918ccb863575dce2545d56e1",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
       "id": "mochi",
       "name": "Mochi",
       "categories": [
@@ -67,6 +180,177 @@
         "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/mochi/sheet.png",
         "bytes": 5129754,
         "sha256": "62c5651b0c6e02b50446a9166d23f41bd9e6622d5bbd3d2e50d35b8cb6a4cffb",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "quackers",
+      "name": "Quackers",
+      "categories": [
+        "objects",
+        "animals"
+      ],
+      "tags": [
+        "duck",
+        "rubber-duck",
+        "glasses",
+        "deadpan",
+        "debugging"
+      ],
+      "description": "A rubber duck who listens to your bug, takes notes and has doubts.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/quackers/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/quackers/sheet.png",
+        "bytes": 6379207,
+        "sha256": "86cec446749bca577e26021f9c39c1fddca69ce29623c056f3cf3654da9a7278",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "spike",
+      "name": "Spike",
+      "categories": [
+        "nature"
+      ],
+      "tags": [
+        "cactus",
+        "plant",
+        "flower",
+        "grumpy",
+        "moody"
+      ],
+      "description": "A grumpy cactus with a sign that says no. Finish the job and its flower opens.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/spike/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/spike/sheet.png",
+        "bytes": 5771877,
+        "sha256": "903b63fec125d7d232a17ea9434d8d2c82d720bbe9839ec54b83759e14c591ee",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "tapi",
+      "name": "Tapi",
+      "categories": [
+        "food"
+      ],
+      "tags": [
+        "boba",
+        "milk-tea",
+        "drink",
+        "sweet",
+        "cute"
+      ],
+      "description": "Brown sugar milk tea with a tiny pearl friend, who falls out when something goes wrong.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/tapi/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/tapi/sheet.png",
+        "bytes": 6723024,
+        "sha256": "d548b47843a924f3d6336ca0a3aa2d932f0b3623f6c1b752cf4c1cbbd6757216",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "wisp",
+      "name": "Wisp",
+      "categories": [
+        "fantasy"
+      ],
+      "tags": [
+        "ghost",
+        "headphones",
+        "music",
+        "moody",
+        "spooky",
+        "night"
+      ],
+      "description": "A ghost on the night shift: headphones on, coffee in hand, not impressed.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/wisp/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/wisp/sheet.png",
+        "bytes": 5789019,
+        "sha256": "92b198795166dbb00c6c7cc2aba2a42372b9ada020fde5a7e89ae292841d40fa",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "yuzu",
+      "name": "Yuzu",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "capybara",
+        "hot-tub",
+        "orange",
+        "calm",
+        "sleepy"
+      ],
+      "description": "A capybara who works from a hot tub. Errors cost it one drop of sweat, and never the orange on its head.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/yuzu/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/yuzu/sheet.png",
+        "bytes": 5768280,
+        "sha256": "fd7e02ad1353474afea96e9502bca0819ec01aa9586f5b633589fc9180425ad6",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "zero",
+      "name": "Zero",
+      "categories": [
+        "humans",
+        "anime"
+      ],
+      "tags": [
+        "hacker",
+        "hoodie",
+        "visor",
+        "neon",
+        "cool"
+      ],
+      "description": "A hacker of few words. The visor says the rest.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/zero/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/zero/sheet.png",
+        "bytes": 6939029,
+        "sha256": "b2defe71ac5b5a777d0a04bb11cac004bb55842a8b98510f76cd47c56f268bcc",
         "frameWidth": 192,
         "frameHeight": 208,
         "columns": 16,
