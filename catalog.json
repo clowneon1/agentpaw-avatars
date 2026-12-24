@@ -1,0 +1,39 @@
+{
+  "format": "agentpaw-catalog",
+  "version": 1,
+  "categories": [
+    {
+      "id": "animals",
+      "name": "Animals"
+    },
+    {
+      "id": "humans",
+      "name": "Humans"
+    },
+    {
+      "id": "fantasy",
+      "name": "Fantasy"
+    },
+    {
+      "id": "robots",
+      "name": "Robots"
+    },
+    {
+      "id": "food",
+      "name": "Food"
+    },
+    {
+      "id": "nature",
+      "name": "Nature"
+    },
+    {
+      "id": "objects",
+      "name": "Objects"
+    },
+    {
+      "id": "seasonal",
+      "name": "Seasonal"
+    }
+  ],
+  "avatars": []
+}
