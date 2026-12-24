@@ -8,6 +8,7 @@ An avatar can be in several categories; each idea is listed once, under its main
 | Animals | **Fox**, penguin, owl, frog, capybara, axolotl, hedgehog, otter, sloth |
 | Pets | Cat, puppy, hamster, bunny, parrot, goldfish in a bowl (all also Animals) |
 | Humans | **Hoodie coder**, astronaut, chef, detective, scientist, gardener, librarian, barista |
+| Anime | **Catgirl coder**, ninja apprentice, magical girl, mecha pilot, samurai, shrine fox spirit, sleepy student, chibi demon (all original) |
 | Fantasy | **Baby dragon**, ghost, wizard, unicorn, phoenix chick, yeti, forest spirit |
 | Robots | **Retro box robot**, floating drone, tiny mech, wind-up toy, robot dog (also Pets) |
 | Food | **Boba cup**, toast, sushi roll, avocado, dumpling, coffee mug |
@@ -16,6 +17,8 @@ An avatar can be in several categories; each idea is listed once, under its main
 | Seasonal | Snowman, pumpkin, gingerbread person, spring chick, paper lantern |
 
 The rubber duck is a good early extra: programmers already talk to one while debugging.
+
+Anime means the style: big eyes, small body, bold hair. Never a character from a real show, game or manga.
 
 When picking one, check that:
 

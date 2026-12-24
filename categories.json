@@ -2,6 +2,7 @@
   { "id": "animals", "name": "Animals" },
   { "id": "pets", "name": "Pets" },
   { "id": "humans", "name": "Humans" },
+  { "id": "anime", "name": "Anime" },
   { "id": "fantasy", "name": "Fantasy" },
   { "id": "robots", "name": "Robots" },
   { "id": "food", "name": "Food" },
