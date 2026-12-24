@@ -43,5 +43,35 @@
       "name": "Seasonal"
     }
   ],
-  "avatars": []
+  "avatars": [
+    {
+      "id": "mochi",
+      "name": "Mochi",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "tags": [
+        "cat",
+        "chubby",
+        "orange",
+        "cute",
+        "calm"
+      ],
+      "description": "A chubby orange and white cat who stays calm about everything and does it all with their tail.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/mochi/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/mochi/sheet.png",
+        "bytes": 5129754,
+        "sha256": "62c5651b0c6e02b50446a9166d23f41bd9e6622d5bbd3d2e50d35b8cb6a4cffb",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    }
+  ]
 }
