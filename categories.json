@@ -1,5 +1,6 @@
 [
   { "id": "animals", "name": "Animals" },
+  { "id": "pets", "name": "Pets" },
   { "id": "humans", "name": "Humans" },
   { "id": "fantasy", "name": "Fantasy" },
   { "id": "robots", "name": "Robots" },

@@ -22,7 +22,7 @@ avatars/<id>/
    ```json
    {
      "name": "Fox",
-     "category": "animals",
+     "categories": ["animals", "pets"],
      "tags": ["forest", "orange"],
      "description": "A small fox with a very big tail.",
      "author": "your-name",
@@ -33,7 +33,8 @@ avatars/<id>/
 
 4. Run `npm install` once, then `npm run build`. Commit everything, or open a pull request.
 
-- **category:** exactly one id from `categories.json`. Use `tags` for anything else.
+- **categories:** one or more ids from `categories.json`. The avatar shows up under each of them.
+- **tags:** up to 8 free words for search, or an empty list.
 - **license:** `CC0-1.0`, `CC-BY-4.0` or `MIT`.
 - **version:** raise it by 1 whenever `sheet.png` changes.
 

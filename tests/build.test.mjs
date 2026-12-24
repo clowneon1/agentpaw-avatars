@@ -7,7 +7,7 @@ import { PNG } from "pngjs";
 import { build, gridOf } from "../scripts/build.mjs";
 
 const META = {
-  name: "Fox", category: "animals", tags: ["forest"], description: "A small fox.",
+  name: "Fox", categories: ["animals", "pets"], tags: ["forest"], description: "A small fox.",
   author: "someone", license: "CC0-1.0", version: 1,
 };
 
@@ -23,7 +23,7 @@ function repo(t, id = "fox", meta = META, png = sheet()) {
   const root = mkdtempSync(join(tmpdir(), "avatars-"));
   t.after(() => rmSync(root, { recursive: true, force: true }));
   mkdirSync(join(root, "avatars", id), { recursive: true });
-  writeFileSync(join(root, "categories.json"), JSON.stringify([{ id: "animals", name: "Animals" }]));
+  writeFileSync(join(root, "categories.json"), JSON.stringify([{ id: "animals", name: "Animals" }, { id: "pets", name: "Pets" }]));
   writeFileSync(join(root, "avatars", id, "avatar.json"), JSON.stringify(meta));
   writeFileSync(join(root, "avatars", id, "sheet.png"), png);
   return root;
@@ -44,7 +44,7 @@ test("build writes the catalog and preview, then check passes", (t) => {
   assert.deepEqual(build(root).errors, []);
   const catalog = JSON.parse(readFileSync(join(root, "catalog.json"), "utf8"));
   assert.equal(catalog.avatars[0].id, "fox");
-  assert.equal(catalog.avatars[0].category, "animals");
+  assert.deepEqual(catalog.avatars[0].categories, ["animals", "pets"]);
   assert.match(catalog.avatars[0].sheet.sha256, /^[0-9a-f]{64}$/);
   const preview = PNG.sync.read(readFileSync(join(root, "avatars/fox/preview.png")));
   assert.deepEqual([preview.width, preview.height, preview.data[0]], [16, 16, 255]);
@@ -61,7 +61,10 @@ test("a changed sheet needs a higher version", (t) => {
 });
 
 for (const [what, id, meta, png, error] of [
-  ["an unknown category", "fox", { ...META, category: "cars" }, sheet(), /category must be one of/],
+  ["an unknown category", "fox", { ...META, categories: ["animals", "cars"] }, sheet(), /categories must be/],
+  ["no category", "fox", { ...META, categories: [] }, sheet(), /categories must be/],
+  ["a repeated category", "fox", { ...META, categories: ["pets", "pets"] }, sheet(), /categories must be/],
+  ["a category that is not a list", "fox", { ...META, categories: "pets" }, sheet(), /categories must be/],
   ["a misspelt field", "fox", { ...META, tag: [] }, sheet(), /unknown field "tag"/],
   ["a missing license", "fox", { ...META, license: undefined }, sheet(), /license must be/],
   ["a bad folder name", "Red_Fox", META, sheet(), /folder name/],

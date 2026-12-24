@@ -10,7 +10,7 @@ import { PNG } from "pngjs";
 export const BASE_URL = "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main";
 const MAX_SHEET_BYTES = 20 * 1024 * 1024; // the app's own limit
 const LICENSES = ["CC0-1.0", "CC-BY-4.0", "MIT"];
-const FIELDS = ["name", "category", "tags", "description", "author", "license", "version"];
+const FIELDS = ["name", "categories", "tags", "description", "author", "license", "version"];
 // Ids the app uses itself: the characters it ships, and older ones it replaces.
 const RESERVED = [
   "bundled", "maple", "slime", "clad", "puppy", "fluffy-dog", "pixel-slime", "byte-ghost",
@@ -39,7 +39,10 @@ export function problemsIn(meta, categoryIds) {
   const out = [];
   for (const key of Object.keys(meta)) if (!FIELDS.includes(key)) out.push(`unknown field "${key}"`);
   if (!isText(meta.name, 40)) out.push("name must be 1 to 40 characters");
-  if (!categoryIds.includes(meta.category)) out.push(`category must be one of: ${categoryIds.join(", ")}`);
+  const picked = meta.categories;
+  if (!Array.isArray(picked) || picked.length === 0 || new Set(picked).size !== picked.length || !picked.every((c) => categoryIds.includes(c))) {
+    out.push(`categories must be a list of one or more different ids from: ${categoryIds.join(", ")}`);
+  }
   if (!Array.isArray(meta.tags) || meta.tags.length > 8 || !meta.tags.every(validId)) {
     out.push("tags must be a list of up to 8 lowercase words");
   }
