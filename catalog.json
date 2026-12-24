@@ -45,6 +45,88 @@
   ],
   "avatars": [
     {
+      "id": "bada",
+      "name": "Bada",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "tags": [
+        "cat",
+        "white",
+        "big-face",
+        "deadpan"
+      ],
+      "description": "A small white cat with an extremely big face. It has no thoughts. When a build breaks, it comes closer and stares.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/bada/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/bada/sheet.png",
+        "bytes": 8426763,
+        "sha256": "da52ac51c0c2de67497e557edf9a90f2e17813e2bb2daa4bbba1d661826321d8",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "berry",
+      "name": "Berry",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "hedgehog",
+        "strawberry",
+        "disguise",
+        "cute"
+      ],
+      "description": "A hedgehog dressed as a strawberry. When a build breaks, it curls up and rolls away.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/berry/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/berry/sheet.png",
+        "bytes": 6653097,
+        "sha256": "acf880232fe0f84e4092acbd4ad8d78a8b6623518bbcf994c7d54fbd3c0a08eb",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "blub",
+      "name": "Blub",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "seal",
+        "big-eyes",
+        "gentle",
+        "cute"
+      ],
+      "description": "A baby seal, mostly eyes. It needs a kind word. When a build breaks, it needs two.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/blub/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/blub/sheet.png",
+        "bytes": 5965424,
+        "sha256": "4f521e80027a1f5af64be2af8bc55b76bcdc457be0d3509fdf7dcad67d67632e",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
       "id": "ember",
       "name": "Ember",
       "categories": [
@@ -65,6 +147,33 @@
         "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/ember/sheet.png",
         "bytes": 8625720,
         "sha256": "6654fdb45d26d44e043c580e89c43b52cdcf0f00a205118a7449f70cca71cce9",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "genda",
+      "name": "Genda",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "elephant",
+        "marigold",
+        "flower",
+        "shy"
+      ],
+      "description": "A baby elephant named after her marigold. When a build breaks, she hides behind it.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/genda/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/genda/sheet.png",
+        "bytes": 8015268,
+        "sha256": "55d7a4efa41f7c285b980ee0689c16e4f8aa05fede91fb268692b0f43c2ecf13",
         "frameWidth": 192,
         "frameHeight": 208,
         "columns": 16,
@@ -187,6 +296,117 @@
       }
     },
     {
+      "id": "nimbus",
+      "name": "Nimbus",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "sheep",
+        "cloud",
+        "sleepy",
+        "rain"
+      ],
+      "description": "A sheep who is mostly cloud, asleep and slightly floating. When a build breaks, it rains.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/nimbus/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/nimbus/sheet.png",
+        "bytes": 6492921,
+        "sha256": "d4362fffd3ce987d3cf3508a096ec1ad34c652043c74a691be30355c13679c57",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "pippin",
+      "name": "Pippin",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "chick",
+        "bird",
+        "leaf",
+        "rain",
+        "cute"
+      ],
+      "description": "A round chick with a leaf for an umbrella. It always expects rain. When a build breaks, it was right.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/pippin/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/pippin/sheet.png",
+        "bytes": 7637699,
+        "sha256": "c81c6a60fbfb2d877495593ca52b2233472e54e463e52048ffdb8c53aab4c877",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "pocket",
+      "name": "Pocket",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "tags": [
+        "hamster",
+        "seed",
+        "snack",
+        "cute"
+      ],
+      "description": "A hamster saving one seed for later. When a build breaks, he drops everything he had.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/pocket/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/pocket/sheet.png",
+        "bytes": 6819995,
+        "sha256": "1bfa8fdb884228bced504df508718a3f77d4f7859be0bd8755d05b6114267553",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "puddle",
+      "name": "Puddle",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "tags": [
+        "bunny",
+        "rabbit",
+        "sleepy",
+        "cute"
+      ],
+      "description": "A bunny who has mostly melted onto your taskbar. When a build breaks, it melts completely.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/puddle/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/puddle/sheet.png",
+        "bytes": 5752035,
+        "sha256": "a4394abea37affab58dd6abcc08d8ed6b9ebee51745e8bfe558351860b4b9262",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
       "id": "quackers",
       "name": "Quackers",
       "categories": [
@@ -209,6 +429,61 @@
         "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/quackers/sheet.png",
         "bytes": 6379207,
         "sha256": "86cec446749bca577e26021f9c39c1fddca69ce29623c056f3cf3654da9a7278",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "quilt",
+      "name": "Quilt",
+      "categories": [
+        "animals"
+      ],
+      "tags": [
+        "bear",
+        "blanket",
+        "cozy",
+        "sleepy"
+      ],
+      "description": "A bear who will not leave the blanket. When a build breaks, only the eyes are left.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/quilt/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/quilt/sheet.png",
+        "bytes": 9199292,
+        "sha256": "ab6e21e0b4300da284ee852c8526177c5397fecf626585db8c2c3d3d34546df3",
+        "frameWidth": 192,
+        "frameHeight": 208,
+        "columns": 16,
+        "rows": 18
+      }
+    },
+    {
+      "id": "socks",
+      "name": "Socks",
+      "categories": [
+        "animals",
+        "pets"
+      ],
+      "tags": [
+        "puppy",
+        "dog",
+        "sock",
+        "playful"
+      ],
+      "description": "A puppy with your sock. It is his sock now. When a build breaks, he offers it back.",
+      "author": "clowneon1",
+      "license": "CC-BY-4.0",
+      "version": 1,
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/socks/preview.png",
+      "sheet": {
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/socks/sheet.png",
+        "bytes": 7792675,
+        "sha256": "e477bfa8666b787254f646dd903e202452aff1e596ece58260b7a87ef4ee114c",
         "frameWidth": 192,
         "frameHeight": 208,
         "columns": 16,

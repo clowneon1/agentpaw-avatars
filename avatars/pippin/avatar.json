@@ -1,0 +1,9 @@
+{
+  "name": "Pippin",
+  "categories": ["animals"],
+  "tags": ["chick", "bird", "leaf", "rain", "cute"],
+  "description": "A round chick with a leaf for an umbrella. It always expects rain. When a build breaks, it was right.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

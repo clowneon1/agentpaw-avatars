@@ -15,6 +15,16 @@
 | Spike, a cactus | moody | Its sign says NO! | The flower opens, the sign says ok |
 | Zero, a hacker | cool | Red visor, 404 | Peace sign |
 | Hana, an oni | fierce | White eyes, gritted teeth | Club in the air |
+| Bada, a cat with a big face | deadpan | Comes closer and stares | Jumps, eyes shut with joy |
+| Puddle, a melted bunny | sleepy | Melts completely | Hops off the ground |
+| Quilt, a bear in a blanket | cozy | Only the eyes are left | Jumps, blanket and all |
+| Pippin, a chick with a leaf | cute | It rains | Leaf up, beak wide open |
+| Berry, a hedgehog as a strawberry | cute | Rolls away | Jumps, sparkles |
+| Blub, a baby seal | gentle | Sobs | Bounces, happy eyes |
+| Nimbus, a cloud sheep | sleepy | Turns grey and rains | Wakes up and jumps |
+| Socks, a puppy | playful | Offers you the sock | Jumps, the sock swings |
+| Genda, a baby elephant | shy | Hides behind her marigold | Waves the marigold |
+| Pocket, a hamster | cute | Drops all the seeds | Jumps, keeps hold of the seed |
 
 ## Next
 

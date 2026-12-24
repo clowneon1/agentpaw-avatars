@@ -1,0 +1,9 @@
+{
+  "name": "Puddle",
+  "categories": ["animals", "pets"],
+  "tags": ["bunny", "rabbit", "sleepy", "cute"],
+  "description": "A bunny who has mostly melted onto your taskbar. When a build breaks, it melts completely.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

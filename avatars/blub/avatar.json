@@ -1,0 +1,9 @@
+{
+  "name": "Blub",
+  "categories": ["animals"],
+  "tags": ["seal", "big-eyes", "gentle", "cute"],
+  "description": "A baby seal, mostly eyes. It needs a kind word. When a build breaks, it needs two.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

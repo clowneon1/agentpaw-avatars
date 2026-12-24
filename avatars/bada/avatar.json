@@ -1,0 +1,9 @@
+{
+  "name": "Bada",
+  "categories": ["animals", "pets"],
+  "tags": ["cat", "white", "big-face", "deadpan"],
+  "description": "A small white cat with an extremely big face. It has no thoughts. When a build breaks, it comes closer and stares.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Socks",
+  "categories": ["animals", "pets"],
+  "tags": ["puppy", "dog", "sock", "playful"],
+  "description": "A puppy with your sock. It is his sock now. When a build breaks, he offers it back.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

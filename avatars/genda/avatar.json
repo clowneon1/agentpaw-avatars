@@ -1,0 +1,9 @@
+{
+  "name": "Genda",
+  "categories": ["animals"],
+  "tags": ["elephant", "marigold", "flower", "shy"],
+  "description": "A baby elephant named after her marigold. When a build breaks, she hides behind it.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}
