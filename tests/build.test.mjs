@@ -80,3 +80,12 @@ for (const [what, id, meta, png, error] of [
     assert.ok(!existsSync(join(root, "catalog.json")));
   });
 }
+
+test("the README's steps use commands that exist, and its links to headings work", () => {
+  const read = (f) => readFileSync(new URL(`../${f}`, import.meta.url), "utf8");
+  const readme = read("README.md"), { scripts } = JSON.parse(read("package.json"));
+  for (const [, name] of readme.matchAll(/npm run ([\w-]+)/g)) assert.ok(scripts[name], name);
+  const headings = [...readme.matchAll(/^#+ (.+?)\r?$/gm)].map((m) => `#${m[1].toLowerCase().replaceAll(" ", "-")}`);
+  for (const [, to] of readme.matchAll(/\]\((#[^)]+)\)/g)) assert.ok(headings.includes(to), to);
+  assert.ok(headings.includes("#send-it-in"), "agentpaw's README links here");
+});
