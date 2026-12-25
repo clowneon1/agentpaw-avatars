@@ -2,8 +2,8 @@
   "name": "Berry",
   "categories": ["animals"],
   "tags": ["hedgehog", "strawberry", "disguise", "cute"],
-  "description": "A hedgehog dressed as a strawberry. When a build breaks, it curls up and rolls away.",
+  "description": "A hedgehog dressed as a strawberry. When a build breaks, a leaf falls off the disguise.",
   "author": "clowneon1",
   "license": "CC-BY-4.0",
-  "version": 1
+  "version": 2
 }

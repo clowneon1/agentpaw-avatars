@@ -5,26 +5,26 @@
 | Avatar | Personality | Error | Finished |
 | --- | --- | --- | --- |
 | Maple, a red panda | gentle | Tears up, ears down | Jumps, arms up, laughing |
-| Quackers, a rubber duck | deadpan | Raises an eyebrow, crosses out its notes | Throws the notes in the air |
+| Quackers, a rubber duck | deadpan | Raises an eyebrow | Hops, laughing |
 | Yuzu, a capybara in a tub | calm, sleepy | One drop of sweat | The orange jumps, bubbles fly |
-| Lotl, an axolotl | cute | Gills droop, hands on its cheeks | Gills lift |
-| Wisp, a ghost | moody | Hands up to its headphones: too loud | Music notes, almost a smile |
+| Lotl, an axolotl | cute | Gills droop, tears up | Gills lift |
+| Wisp, a ghost | moody | Eyes shut tight: too loud | Hops, almost a smile |
 | Ember, a dragon | fierce | Breathes fire | Wings wide |
 | Glitch, an old computer | chaotic | Blue screen, sparks | Pixel confetti |
 | Tapi, a cup of milk tea | cute | Leans over, its pearl falls out | Pearls bounce |
-| Spike, a cactus | moody | Its sign says NO! | The flower opens, the sign says ok |
-| Zero, a hacker | cool | Red visor, 404 | Peace sign |
-| Hana, an oni | fierce | White eyes, gritted teeth | Club in the air |
+| Spike, a cactus | moody | Its sign says NO! | The flower opens |
+| Zero, a hacker | cool | Red visor, 404 | Stars in its visor |
+| Hana, an oni | fierce | White eyes, gritted teeth | Jumps, club at her side |
 | Bada, a cat with a big face | deadpan | Comes closer and stares | Jumps, eyes shut with joy |
 | Puddle, a melted bunny | sleepy | Melts completely | Hops off the ground |
 | Quilt, a bear in a blanket | cozy | Only the eyes are left | Jumps, blanket and all |
 | Pippin, a chick with a leaf | cute | It rains | Leaf up, beak wide open |
-| Berry, a hedgehog as a strawberry | cute | Rolls away | Jumps, sparkles |
-| Blub, a baby seal | gentle | Sobs | Bounces, happy eyes |
-| Nimbus, a cloud sheep | sleepy | Turns grey and rains | Wakes up and jumps |
-| Socks, a puppy | playful | Offers you the sock | Jumps, the sock swings |
-| Genda, a baby elephant | shy | Hides behind her marigold | Waves the marigold |
-| Pocket, a hamster | cute | Drops all the seeds | Jumps, keeps hold of the seed |
+| Berry, a hedgehog as a strawberry | cute | A leaf falls off | Jumps, sparkles |
+| Blub, a baby seal | gentle | Sobs | Balances a ball |
+| Nimbus, a cloud sheep | sleepy | Turns grey and rains | A rainbow |
+| Biscuit, a puppy | playful | Ears hang, one tear | Jumps, ears up |
+| Genda, a baby elephant | shy | Hides behind her marigold | Throws petals |
+| Pocket, a hamster | cute | Drops all the seeds | Jumps, three seeds on his head |
 
 ## Next
 
