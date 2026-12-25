@@ -2,8 +2,8 @@
   "name": "Quackers",
   "categories": ["objects", "animals"],
   "tags": ["duck", "rubber-duck", "glasses", "deadpan", "debugging"],
-  "description": "A rubber duck who listens to your bug, takes notes and has doubts.",
+  "description": "A rubber duck who listens to your bug and has doubts.",
   "author": "clowneon1",
   "license": "CC-BY-4.0",
-  "version": 1
+  "version": 2
 }
