@@ -267,28 +267,28 @@
       }
     },
     {
-      "id": "mochi",
-      "name": "Mochi",
+      "id": "maple",
+      "name": "Maple",
       "categories": [
         "animals",
         "pets"
       ],
       "tags": [
-        "cat",
-        "chubby",
+        "red-panda",
+        "leaf",
         "orange",
         "cute",
-        "calm"
+        "gentle"
       ],
-      "description": "A chubby orange and white cat who stays calm about everything and does it all with their tail.",
+      "description": "A round little red panda with a leaf on her head.",
       "author": "clowneon1",
       "license": "CC-BY-4.0",
       "version": 1,
-      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/mochi/preview.png",
+      "preview": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/maple/preview.png",
       "sheet": {
-        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/mochi/sheet.png",
-        "bytes": 5129754,
-        "sha256": "62c5651b0c6e02b50446a9166d23f41bd9e6622d5bbd3d2e50d35b8cb6a4cffb",
+        "url": "https://raw.githubusercontent.com/clowneon1/agentpaw-avatars/main/avatars/maple/sheet.png",
+        "bytes": 4385592,
+        "sha256": "da9538724b9fe07b224fca8f842f1bcd5adea96d6583d114cbe90218c9158632",
         "frameWidth": 192,
         "frameHeight": 208,
         "columns": 16,

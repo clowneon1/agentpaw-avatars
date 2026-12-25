@@ -13,7 +13,7 @@ const LICENSES = ["CC0-1.0", "CC-BY-4.0", "MIT"];
 const FIELDS = ["name", "categories", "tags", "description", "author", "license", "version"];
 // Ids the app uses itself: the characters it ships, and older ones it replaces.
 const RESERVED = [
-  "bundled", "maple", "slime", "clad", "puppy", "fluffy-dog", "pixel-slime", "byte-ghost",
+  "bundled", "mochi", "slime", "clad", "puppy", "fluffy-dog", "pixel-slime", "byte-ghost",
   "bolt-bot", "pip-penguin", "claude",
 ];
 
