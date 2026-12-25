@@ -31,7 +31,9 @@ avatars/<id>/
    }
    ```
 
-4. Run `npm install` once, then `npm run build`. Commit everything, or open a pull request.
+4. Run `npm install` once, then `npm run build`. It makes the preview and updates the catalog.
+
+Then [send it in](#send-it-in).
 
 - **categories:** one or more ids from `categories.json`. The avatar shows up under each of them.
 - **tags:** up to 8 free words for search, or an empty list.
@@ -39,6 +41,43 @@ avatars/<id>/
 - **version:** raise it by 1 whenever `sheet.png` changes.
 
 Only original characters: nothing from films, games, brands or real people.
+
+## Send it in
+
+Anyone can add an avatar. You need a GitHub account, Git and Node.js 22 or newer.
+
+1. Press **Fork** at the top of this page, then get your copy and start a branch:
+
+   ```
+   git clone https://github.com/<your-user>/agentpaw-avatars
+   cd agentpaw-avatars
+   npm install
+   git switch -c add-fox
+   ```
+
+2. [Add your avatar](#add-an-avatar), then check it. Both must pass; the pull request runs them too:
+
+   ```
+   npm run check
+   npm test
+   ```
+
+3. Commit everything, including `preview.png` and `catalog.json`, and push:
+
+   ```
+   git add avatars/fox catalog.json
+   git commit -m "Add Fox"
+   git push -u origin add-fox
+   ```
+
+4. Open your fork on GitHub and press **Compare & pull request**. Leave the base as `main`. Say who
+   drew the character and how, and add a picture of the sheet.
+
+One avatar per pull request, please. If `catalog.json` conflicts with a newer avatar, update your
+branch from `main` and run `npm run build` again. Once it is merged, the avatar shows up in the app's
+gallery; there is no app update to wait for.
+
+Found a problem, or have an idea but no drawing? [Open an issue](https://github.com/clowneon1/agentpaw-avatars/issues).
 
 ## Add a category
 
