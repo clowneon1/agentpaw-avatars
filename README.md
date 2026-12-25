@@ -1,6 +1,9 @@
 # agentpaw avatars
 
-Extra characters for [agentpaw](https://github.com/clowneon1/agentpaw). The app lists what is in
+Extra characters for [agentpaw](https://github.com/clowneon1/agentpaw), a desktop pet for Claude Code.
+Meet them all at **[agentpaw.codepenguin.in](https://agentpaw.codepenguin.in/)**.
+
+The app lists what is in
 `catalog.json`; each user downloads only the ones they pick.
 
 ```
