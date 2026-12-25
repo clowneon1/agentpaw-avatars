@@ -1,0 +1,9 @@
+{
+  "name": "Maple",
+  "categories": ["animals", "pets"],
+  "tags": ["red-panda", "leaf", "orange", "cute", "gentle"],
+  "description": "A round little red panda with a leaf on her head.",
+  "author": "clowneon1",
+  "license": "CC-BY-4.0",
+  "version": 1
+}

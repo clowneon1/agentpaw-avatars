@@ -4,7 +4,7 @@
 
 | Avatar | Personality | Error | Finished |
 | --- | --- | --- | --- |
-| Mochi, a chubby cat | calm | Ears down, tail low | Tail up |
+| Maple, a red panda | gentle | Tears up, ears down | Jumps, arms up, laughing |
 | Quackers, a rubber duck | deadpan | Raises an eyebrow, crosses out its notes | Throws the notes in the air |
 | Yuzu, a capybara in a tub | calm, sleepy | One drop of sweat | The orange jumps, bubbles fly |
 | Lotl, an axolotl | cute | Gills droop, hands on its cheeks | Gills lift |
@@ -68,4 +68,4 @@ When picking one, check that:
 
 - it is easy to recognise when small
 - it can sleep, think, type, wave, celebrate and look upset
-- its outline differs from Maple, Slime, Clad and what is already here
+- its outline differs from Mochi, Slime, Clad and what is already here
